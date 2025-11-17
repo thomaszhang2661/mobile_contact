@@ -1,0 +1,10 @@
+# Define a global platform for your project to match CocoaPods dependencies
+platform :ios, '16.6'
+
+target 'WA7_Zhang_5301' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # Pods for WA7_Zhang_5301
+  pod 'Alamofire'
+end
